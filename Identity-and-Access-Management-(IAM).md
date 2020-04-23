@@ -1,4 +1,4 @@
-# **Identity Access Management (IAM)**
+# **Identity and Access Management (IAM)**
 
 IAM allows you to manage users and their level of access to the AWS console. It provides -
 
